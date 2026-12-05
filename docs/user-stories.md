@@ -7,6 +7,9 @@
 **Saya ingin** dapat memilih dan spawn device jaringan  
 **Sehingga** saya dapat mulai membangun topologi jaringan
 
+**Prioritas:** HIGH 🔴  
+**Story Points:** 5
+
 **Acceptance Criteria:**
 - Tersedia menu untuk memilih jenis device (Router, Switch, PC, Server)
 - Device muncul di workspace setelah dipilih
@@ -17,6 +20,9 @@
 **Saya ingin** dapat mengatur IP address pada device  
 **Sehingga** device dapat berkomunikasi dalam jaringan
 
+**Prioritas:** HIGH 🔴  
+**Story Points:** 8
+
 **Acceptance Criteria:**
 - Terdapat UI untuk input IP address
 - System validasi format IP yang benar
@@ -26,6 +32,9 @@
 **Sebagai** siswa  
 **Saya ingin** dapat menghubungkan dua device dengan kabel  
 **Sehingga** dapat membentuk koneksi jaringan
+
+**Prioritas:** MEDIUM 🟡  
+**Story Points:** 5
 
 **Acceptance Criteria:**
 - Dapat memilih source dan destination device
